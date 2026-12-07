@@ -1,6 +1,6 @@
-# ab-images
+# ab-media
 
-This repository holds **published media only**: the `<client>/<test-name>/<file>` files served on GitHub Pages at `https://conversion-rate-store.github.io/ab-images/...`. They are committed by the CI of [Conversion-Rate-Store/ab-tests-src](https://github.com/Conversion-Rate-Store/ab-tests-src), from each test's `media/` folder.
+This repository holds **published media only**: the `<client>/<test-name>/<file>` files served on GitHub Pages at `https://conversion-rate-store.github.io/ab-media/...`. They are committed by the CI of [Conversion-Rate-Store/ab-tests-src](https://github.com/Conversion-Rate-Store/ab-tests-src), from each test's `media/` folder.
 
 - Do not add, edit or delete media files here. To add or change one, work in `ab-tests-src` (see its `CLAUDE.md`).
 - Do not rename, move or delete files or folders: a running test may still load them, and its URL would break.
